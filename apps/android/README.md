@@ -145,6 +145,11 @@ after a call is over, because WebView doesn't report when a page stops capturing
 playing an audio or video element aloud, is also never unloaded for memory (#14406). Sound made only with Web Audio
 isn't heard (#13833).
 
+## Sorting tabs
+
+Sort Tabs saves the new order, which the grid keeps. The stacked view orders tabs by last use, so there a sort shows only
+until Tabs opens again (#20528).
+
 ## The last tab
 
 With no tabs left, Start is the home screen, as on iPhone. Tabs gives way to it once it has nothing to show: no regular
